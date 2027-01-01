@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini 生態系與開發實戰｜互動式雲端學習平台</title>
+    <meta
+      name="description"
+      content="專為具備 Python 與 AI 經驗的開發者打造的互動式 Gemini 學習儀表板，涵蓋生態系分工、思考參數、結構化輸出、工具調用、快取成本與 Agent / MCP / Skills 架構。"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('gemini_lab_state_v1');
+          var theme = 'dark';
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && (parsed.theme === 'dark' || parsed.theme === 'light')) {
+              theme = parsed.theme;
+            }
+          }
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/gemini-lab/assets/index-eOp4Mzol.js"></script>
+    <link rel="stylesheet" crossorigin href="/gemini-lab/assets/index-Fxr80pqX.css">
+  </head>
+  <body class="bg-bg text-fg antialiased selection:bg-info/30 selection:text-fg">
+    <div id="root"></div>
+  </body>
+</html>
